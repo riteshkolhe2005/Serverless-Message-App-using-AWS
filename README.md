@@ -40,25 +40,25 @@ DynamoDB (Connection Storage)
 
 ### 🔐 Login Interface
 
-![Login](screenshots/login.png)
+![Login](Screenshots/login.png)
 
 ---
 
 ### 💬 Chat Interface
 
-![Chat UI](screenshots/chat-ui.png)
+![Chat UI](Screenshots/chat-ui.png)
 
 ---
 
 ### ☁️ AWS Architecture
 
-![Architecture](screenshots/architecture.png)
+![Architecture](Screenshots/architecture.png)
 
 ---
 
 ### 🔗 API / WebSocket Setup
 
-![API](screenshots/api.png)
+![API](Screenshots/api.png)
 
 ---
 
