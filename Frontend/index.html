@@ -1065,7 +1065,7 @@
             if (!state.currentUser || state.ws) return;
 
             // Replace with your actual WebSocket URL
-            const wsUrl = `wss://xcmb3rq8dg.execute-api.us-east-1.amazonaws.com/test02/?username=${encodeURIComponent(state.currentUser)}`;
+            const wsUrl = `enteryourwebsocketurl?username=${encodeURIComponent(state.currentUser)}`;
 
             try {
                 state.ws = new WebSocket(wsUrl);
